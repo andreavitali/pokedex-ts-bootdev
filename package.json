@@ -1,0 +1,16 @@
+{
+  "name": "pokedex-ts-bootdev",
+  "description": "Build a Pokedex in TypeScript. A project by boot.dev",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsx ./src/main.ts",
+    "start": "tsc && node dist/main.js",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.8",
+    "tsx": "^4.20.6",
+    "vitest": "^4.0.4"
+  }
+}
