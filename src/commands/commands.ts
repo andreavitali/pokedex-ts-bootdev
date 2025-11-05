@@ -11,7 +11,7 @@ export function getCommands(): Record<string, CLICommand> {
   return {
     exit: {
       name: "exit",
-      description: "Exits the pokedex",
+      description: "Exits the Pokedex",
       callback: commandExit
     },
     help: {
@@ -31,12 +31,12 @@ export function getCommands(): Record<string, CLICommand> {
     },
     explore: {
       name: "explore",
-      description: "Explore a location area",
+      description: "See a list of all Pokemon in a given area",
       callback: commandExplore
     },
     catch: {
       name: "catch",
-      description: "Catch a pokemon!",
+      description: "Attempt to catch a pokemon",
       callback: commandCatch
     },
     inspect: {
